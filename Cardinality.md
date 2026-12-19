@@ -1,0 +1,1 @@
+Cardinality simply means the number of distinct elements in a data set.
