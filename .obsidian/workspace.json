@@ -11,14 +11,10 @@
             "id": "22be9ccded34e0e5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "transactionAlert.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "transactionAlert"
+              "title": "New tab"
             }
           }
         ]
@@ -83,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "c9a573794c9cef0d",
@@ -189,35 +184,43 @@
   },
   "active": "22be9ccded34e0e5",
   "lastOpenFiles": [
-    "Untitled 7.md",
-    "transactionAlert.md",
-    "Untitled 6.md",
+    "Just Writing/Cardinality.md",
+    "Just Writing",
+    "New folder",
+    "Omni/Zero Trust Poicy.md",
+    "System Design/Kafka.md",
+    "Omni/Assume Breach.md",
+    "Omni",
+    "Java",
+    "System Design",
+    "Dev",
+    "DSA/Two Sum.md",
+    "DSA/Product of Array Except Self.md",
+    "DSA/Maximum Subarray.md",
+    "DSA/Contains Duplicate.md",
+    "DSA/Best Time to Buy and Sell Stock.md",
+    "DSA",
+    "Untitled 1.md",
     "Untitled 2.md",
+    "Untitled 3.md",
     "Untitled 4.md",
     "Untitled 5.md",
+    "Untitled 6.md",
+    "Untitled 7.md",
+    "Zero Trust Poicy.md",
     "Kafka.md",
-    "Untitled 3.md",
-    "Anomaly.md",
+    "Untitled.md",
+    "transactionAlert.md",
+    "Saviynt.md",
     "LBMS v1.md",
     "Cardinality.md",
+    "Assume Breach.md",
+    "Anomaly.md",
     "Striver DSA Sheet/Two Sum.md",
-    "Untitled.md",
-    "Untitled 1.md",
-    "Striver DSA Sheet/Contains Duplicate.md",
-    "Striver DSA Sheet/Maximum Subarray.md",
-    "Striver DSA Sheet/Product of Array Except Self.md",
-    "Striver DSA Sheet/Best Time to Buy and Sell Stock.md",
     "Pasted image 20260917145608.png",
-    "2026-09-17.md",
     "Untitled",
     "Striver DSA Sheet",
-    "Saviynt.md",
-    "Assume Breach.md",
     "Untitled 2.base",
-    "Untitled 1.base",
-    "Untitled.base",
-    "Untitled.canvas",
-    "Zero Trust Poicy.md",
-    "Welcome.md"
+    "Untitled.canvas"
   ]
 }
